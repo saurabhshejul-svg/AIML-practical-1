@@ -1,0 +1,21 @@
+# Simple Spam Detector
+
+# List of spam words
+spam_words = ["win", "free", "prize", "money", "offer", "click", "buy now"]
+
+# Take message input
+message = input("Enter the message: ").lower()
+
+# Check for spam
+is_spam = False
+
+for word in spam_words:
+    if word in message:
+        is_spam = True
+        break
+
+# Result
+if is_spam:
+    print("This message is SPAM.")
+else:
+    print("This message is NOT SPAM.")
